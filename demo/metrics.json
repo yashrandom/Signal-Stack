@@ -1,0 +1,34 @@
+{
+  "collected_at": "2026-12-05T09:02:49+00:00",
+  "companies": [
+    {
+      "company": "MeetUniversity",
+      "approved_sources": 23,
+      "healthy_approved": 15,
+      "actual_records": 40,
+      "interview_answers": 10,
+      "competitor_candidates": 10,
+      "competitors_with_evidence": 5
+    },
+    {
+      "company": "Shopify",
+      "approved_sources": 2,
+      "healthy_approved": 2,
+      "actual_records": 21,
+      "interview_answers": 10,
+      "competitor_candidates": 0,
+      "competitors_with_evidence": 0
+    },
+    {
+      "company": "Tesla",
+      "approved_sources": 2,
+      "healthy_approved": 1,
+      "actual_records": 20,
+      "interview_answers": 10,
+      "competitor_candidates": 0,
+      "competitors_with_evidence": 0
+    }
+  ],
+  "actual_records_total": 81,
+  "ai_live_tested": false
+}

@@ -1,0 +1,12 @@
+{
+  "passed": [
+    "Answer and follow-up persist; next question advances",
+    "Add, approve and pause source through UI",
+    "Import internal CSV through UI with download provenance",
+    "Evidence panel and written review status",
+    "Brief rendering, exports and action status persistence",
+    "Settings saved and schedules rebuilt",
+    "Mobile layout has no horizontal overflow; zero JavaScript errors"
+  ],
+  "synthetic_test_data_only": true
+}

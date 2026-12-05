@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Signal Stack · Company Intelligence</title><link rel="stylesheet" href="/static/style.css?v=sidebar-scroll-1"></head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="/"><span class="brand-icon">▤</span> signal<span>stack</span></a>
+  <div class="workspace-label">YOUR WORKSPACE</div>
+  <label class="sr-only" for="company">Company</label><select id="company" aria-label="Select company"></select>
+  <button class="new-company" data-action="new-company">＋ Add company</button>
+  <div class="sidebar-menu">
+    <div class="sidebar-scroll-controls" role="group" aria-label="Scroll sidebar menu" hidden>
+      <button id="sidebar-scroll-up" type="button" aria-label="Scroll menu up" aria-controls="sidebar-navigation" title="Scroll menu up">↑</button>
+      <span>Scroll menu</span>
+      <button id="sidebar-scroll-down" type="button" aria-label="Scroll menu down" aria-controls="sidebar-navigation" title="Scroll menu down">↓</button>
+    </div>
+  <nav id="sidebar-navigation" aria-label="Main navigation" tabindex="0">
+    <button data-view="overview" class="active"><span>◈</span> Overview</button>
+    <button data-view="interview"><span>◌</span> Founder interview</button>
+    <button data-view="profile"><span>▧</span> Company profile</button>
+    <button data-view="sources"><span>▤</span> Signal stack</button>
+    <button data-view="feed"><span>≋</span> Intelligence feed</button>
+    <button data-view="briefs"><span>▱</span> Monday brief</button>
+    <button data-view="internal"><span>⇧</span> Internal intelligence</button>
+    <button data-view="activity"><span>◷</span> Activity & audits</button>
+    <button data-view="settings"><span>⚙</span> Settings</button>
+  </nav>
+  </div>
+  <div class="sidebar-bottom"><span class="status-dot"></span><span id="engine">Checking local AI…</span><p>Every signal starts with evidence.</p></div>
+</aside>
+<main>
+  <header class="topbar"><div><span class="eyebrow">COMPANY INTELLIGENCE</span><div id="breadcrumb">Your decision workspace</div></div><div class="top-actions"><span class="local-pill">LOCAL WORKSPACE</span><button class="primary" data-action="weekly">Generate brief <span>↗</span></button></div></header>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <section id="content" aria-live="polite"><div class="empty">Loading your workspace…</div></section>
+  <footer>Signal Stack <span>Evidence → interpretation → action</span></footer>
+</main>
+<dialog id="modal"><button class="close" data-action="close-modal" aria-label="Close dialog">×</button><div id="modal-content"></div></dialog>
+<script src="/static/app.js"></script>
+<script src="/static/sidebar.js?v=sidebar-scroll-1"></script>
+</body></html>
