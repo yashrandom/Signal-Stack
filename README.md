@@ -109,17 +109,4 @@ This is a **single-user local application**. It does not implement user accounts
 - Exports contain only selected evidence snippets. Keep original source links, independently check regulatory claims, and review source permissions before ongoing monitoring.
 - Optional interview answers in the demonstration are hypotheses for testing, **not statements by real founders**.
 
-## GitHub handoff
 
-Create an empty repository in your GitHub account, then use:
-
-```text
-git init
-git add .
-git commit -m "Build Signal Stack company intelligence application"
-git branch -M main
-git remote add origin YOUR_REPOSITORY_URL
-git push -u origin main
-```
-
-`.gitignore` excludes `.env`, your working database and private uploads. Review the demo snapshot before sharing. No GitHub repository or hosted URL was created automatically.
